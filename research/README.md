@@ -70,6 +70,8 @@ This directory holds bounded research inquiries and versioned papers that synthe
 
 ## Research areas
 
+- [Coherent Infrastructure](coherent-infrastructure/README.md) — **exploratory research direction**; the enabling conditions, dependencies, accessibility, maintenance and recovery that shape practical possibilities. No completed comparisons or validated framework.
+
 - [Coherent Design](coherent-design/README.md) — **exploratory / AI-assisted / author review pending**. Investigates coherent defaults, optional complexity, accommodation, clarification, meaningful consent, conflict negotiation, plural representations, and recursive design. Includes sources and unexecuted comparisons; builds on Human(e) Design without replacing its shared review practice.
 
 - [Conscious Systems](conscious-systems/README.md) — **exploratory, AI-assisted seed; author review pending**. Starts with [what can change about a mind while preserving consciousness](conscious-systems/what-can-we-change-about-a-mind.md), separating experience from report, capability, and authority.
