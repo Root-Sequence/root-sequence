@@ -1,7 +1,7 @@
 # AI Commons: Agency, Safety, Infrastructure, and Paths to Independence
 
 **Document role:** Focused research/design companion to [Intelligence Commons](intelligence-commons.md).<br>
-**Status:** OPEN PROPOSAL / draft, 2026-10-24.<br>
+**Status:** OPEN PROPOSAL / AI-assisted draft / author review pending, 2026-10-24.<br>
 **Canonical scope:** Public research questions, institutional comparisons, and proposed transition tests for AI-related shared capabilities.<br>
 **Evidence status:** Normative commitments and design hypotheses, with limited primary-source orientation below. No experiment, participant study, or comprehensive literature review completed.<br>
 **Access:** Public-safe prose prepared for review; no private material imported.
@@ -109,6 +109,8 @@ Use synthetic notes and a fixed task packet with two replaceable tools and a con
 A later participant study needs a separate protocol, voluntary consent, privacy and accessibility provisions, appropriate review, supported participation, and credible comparison conditions. Practical work belongs with an explicitly adopting applied project; this note assigns none a new deliverable.
 
 ## 9. Speculative return and bounded research agenda
+
+The separate [Coercion, Care, and the Extended Hand inquiry](../coercion-care-and-extended-hand/README.md) adds historical context and [proposed comparisons](../coercion-care-and-extended-hand/simulation-proposals.md) for informal hierarchy, meaningful refusal, emergency authority, and social awareness without surveillance. It is an AI-assisted review draft, not a replacement commons charter or evidence that an institutional design works.
 
 Coherent World is a private speculative/consequence workspace. It may transform these public questions into alternative resource and authority arrangements. Its findings would return as proposed requirements or missing mechanisms, not empirical evidence or policy authorization. Private adaptations are not required reading for this note; no unpublished narrative details are included here.
 

@@ -41,6 +41,15 @@ trails:
 
 documents:
   - repo: Root-Sequence/root-sequence
+    path: research/coercion-care-and-extended-hand/README.md
+    role: research
+    trails:
+      - stewardship-authority
+      - mutual-aid-need
+      - privacy-coordination
+      - intelligence-authority
+
+  - repo: Root-Sequence/root-sequence
     path: research/contextual-coherence/README.md
     role: research
     trails:
