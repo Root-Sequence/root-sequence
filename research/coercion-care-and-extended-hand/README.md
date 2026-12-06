@@ -34,7 +34,7 @@
 
 ## Provenance and review
 
-The initiating conversation was titled *Second Amendment Origins*. The retrieved reference exposed the user's final messages about an eye/web image, continuing the inquiry, and two astronaut memes. Earlier assistant passages were unresolved content references; their arguments and sources could not be recovered. An attached SVG was inspected as a small network motif. This draft follows the user's explicit integration request, not an asserted reconstruction of the missing conversation. The original attachment and private dialogue are not copied into the public candidate.
+The inquiry develops an earlier discussion connecting armed liberty, care, autonomy, and the provisional Extended Hand Principle. The surviving source context was incomplete; this draft is a new, source-bounded synthesis, not a reconstruction of the missing discussion. Original conversation material and the supplied visual reference remain outside the public research collection.
 
 Rae supplied the inquiry, the provisional principle's name and requested dimensions, the political questions, creative direction, and the instruction to draft without publishing. Codex, based on GPT-6 (exact variant/settings unavailable), performed repository inspection, source discovery and selected-passages checking, synthesis, criticism, scenario design, original vector drawing, and local integration. The wording and additional hypotheses are substantive AI contributions; they do not establish Rae's endorsement.
 
