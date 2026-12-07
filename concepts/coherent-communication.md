@@ -1,5 +1,7 @@
 # Coherent Communication
 
+**Status:** AI-assisted exploratory research; remaining author and methods review pending. Recorded passage decisions are scoped to the individual sentences in the [development record](../WORK-RECORD.md). Synthetic cases are not human-participant evidence.
+
 How can people develop, express, interpret and change meaning together while retaining authority over their own expression? Communication may carry an existing thought, help form an unfinished one, or change what participants can subsequently notice. These functions can coexist; none guarantees truth, agreement or consent.
 
 ## The problem worth investigating

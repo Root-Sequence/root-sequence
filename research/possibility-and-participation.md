@@ -1,5 +1,7 @@
 # Possibility, participation and the conditions of understanding
 
+**Status:** AI-assisted exploratory synthesis; remaining author and methods review pending. The recorded synthetic cases do not establish practical access, causal effectiveness or human effort savings.
+
 **Role:** cross-project conceptual synthesis and questions, November 27, 2026. Source and assistance limits are recorded in the [integration source register](integration-reviews/sources-2026-11-27.md). These working phrases do not establish novelty or a common causal mechanism.
 
 What conditions made something possible, and what does it make possible next? Existing work on [adaptive continuity](../concepts/dynamic-coherence.md), [agency and automation](../concepts/agency-and-automation.md), [historical contingency](../analysis/historical-contingency.md), [abandoned futures](../futures/abandoned-futures.md) and [Design Grammar](../concepts/design-grammar.md) already asks substantial parts of this question. The addition here is a comparison of their implications, including where the comparison fails.
