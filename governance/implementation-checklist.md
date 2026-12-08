@@ -13,15 +13,21 @@
 - [x] Draft non-endorsement, reciprocal collaboration, and proportionate concern-handling guidance.
 - [x] Add the bounded knowledge/power research question and navigation to the new material.
 
-## Decisions before adoption or a legal change
+## Before adopting the stewardship procedure
 
-- [ ] Review the wording and identify who may authorize each project's publication boundary.
+- [ ] Review the wording and identify who may authorize releases from the central Root Sequence repository.
+- [ ] Review and merge this documentation only after an explicit decision; no auto-merge.
+
+Other projects may opt in through their own review and approval.
+
+## Before affected releases or changes to permissions
+
+Open licensing questions block only the releases or permission changes that depend on resolving them. The dated audit and future license options stay available as references for those decisions.
+
 - [ ] Resolve the Liberation Mass licensing conflict with affected contribution history and rights holders.
 - [ ] Decide licensing for future separable writing, separately from code, data, and media.
 - [ ] Clarify permissions in projects without a top-level license file; preserve existing grants.
 - [ ] Complete a rights-and-consent review of third-party contributions and assets where relevant.
-- [ ] Adopt any project-specific procedure through that project's normal review; do not treat this draft as organizational consent.
-- [ ] Review and merge this documentation only after an explicit decision; no auto-merge.
 
 ## Private professional preparation — keep outside public repositories
 
@@ -74,7 +80,7 @@ The companion [organization PR #12](https://github.com/Root-Sequence/.github/pul
 
 - [ ] Repair the 15 pre-existing reader-documentation failures in their own scoped change.
 - [ ] Repeat compatibility and navigation checks if `main` or another relevant proposal changes before a merge decision.
-- [ ] Obtain the adoption and licensing decisions above; technical validation supplies no approval by itself.
+- [ ] Obtain explicit approval before adopting the central procedure. Resolve applicable rights and licensing questions before an affected release or permission change. Technical validation supplies no approval by itself.
 
 No monitoring automation, archival deposit, trademark registration, patent action, signature, agreement, or legal representation is created by this proposal.
 
