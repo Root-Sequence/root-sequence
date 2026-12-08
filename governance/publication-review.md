@@ -18,7 +18,7 @@ These are handling decisions, not badges of importance. Incompleteness alone is 
 ## Before sharing: the smallest sufficient review
 
 1. **Identify the exact artifact.** Record repository/file, revision or hash, intended audience, purpose, and whether it is already public. Do not backdate approval.
-2. **Separate content types and rights.** Distinguish writing, code, images, data, quotations, third-party contributions, and generated material. Check the relevant [licensing decision](licensing.md); unresolved ownership is not permission.
+2. **Separate content types and rights.** Distinguish writing, code, images, data, quotations, third-party contributions, and generated material. Check the relevant [licensing decision](licensing.md); unresolved ownership is not permission. If permission for one part is unresolved, hold that material. A version that omits it may proceed if the remaining work stands on its own and the exact version and destination receive review and explicit approval.
 3. **Check people and obligations.** Remove unnecessary personal details, private identifiers, unpublished collaborator material, employer/client confidences, and secrets. Consent to one use is not consent to every use.
 4. **Assess concrete risks and alternatives.** Consider harmful enablement, misleading claims, decontextualization, confidentiality, and premature disclosure. Compare full release with a summary, synthetic example, redaction, delay, or no release. Do not assume attribution fixes harm.
 5. **Record provenance and limits.** Identify human contributions, AI assistance, prior work, evidence status, known weaknesses, and the exact version. See [attribution](attribution-provenance.md).
