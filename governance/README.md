@@ -2,7 +2,7 @@
 
 **Status:** proposed operational guidance; AI-assisted draft; author review pending.  
 **Prepared:** 2026-10-22.  
-**Scope:** publication, reuse, provenance, collaboration, and the boundaries of this research commons.
+**Scope:** publication, reuse, provenance, collaboration, and the boundaries of this research commons. If adopted, this guidance applies only to the central Root Sequence repository (`Root-Sequence/root-sequence`). Other projects may opt in through their own review and approval.
 
 Root Sequence should remain useful to people without treating openness as an obligation to disclose everything. These proposals distinguish what the project publishes, what its licenses actually permit, what collaborators expressly agree to, and what it asks people to do voluntarily.
 
