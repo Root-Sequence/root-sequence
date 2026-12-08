@@ -22,7 +22,7 @@ These are handling decisions, not badges of importance. Incompleteness alone is 
 3. **Check people and obligations.** Remove unnecessary personal details, private identifiers, unpublished collaborator material, employer/client confidences, and secrets. Consent to one use is not consent to every use.
 4. **Assess concrete risks and alternatives.** Consider harmful enablement, misleading claims, decontextualization, confidentiality, and premature disclosure. Compare full release with a summary, synthetic example, redaction, delay, or no release. Do not assume attribution fixes harm.
 5. **Record provenance and limits.** Identify human contributions, AI assistance, prior work, evidence status, known weaknesses, and the exact version. See [attribution](attribution-provenance.md).
-6. **Authorize the boundary crossing.** The responsible person explicitly approves the exact public-safe version and destination. Unresolved serious risk or missing permission means hold. Research approval and website deployment approval remain separate.
+6. **Authorize the boundary crossing.** The owning project names the approver, who explicitly approves the exact public-safe version and destination. Record the approver and any delegation in the release record. Hold the release if approval authority is unclear. Unresolved serious risk or missing permission means hold. Research approval and website deployment approval remain separate.
 7. **Verify the actual release.** Inspect the rendered files, links, attachments, commit history exposed by the chosen sharing method, and automation outputs. Record what was actually published, not merely what was planned.
 
 ## Substantive revisions to public research
@@ -44,6 +44,7 @@ risk_and_alternative: "specific pathway and safer alternative considered"
 evidence_status: "hypothesis | normative | tested | other, with details"
 human_and_ai_contributions: "documented roles; no inferred authorship"
 approved_by: null
+approval_delegation: null
 approved_on: null
 approved_scope: null
 publication_destination: null
