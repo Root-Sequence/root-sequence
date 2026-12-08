@@ -30,6 +30,8 @@ The proposals do not establish a governing body, represent other projects' conse
 
 [Project Stewardship](https://github.com/Root-Sequence/.github/blob/main/PROJECT_STEWARDSHIP.md) owns maintenance and documentation propagation. The [commons](../commons/README.md) owns broader commons practice and proposals. This directory owns the narrower publication/reuse procedure, not a competing account of the whole project.
 
+Routine, reversible maintenance may proceed under standing permission within the scope agreed by the responsible project maintainer. Examples include repairing a broken link to the same document and regenerating an index from approved sources. Changes to research claims, evidence limits, disclosures, access, permissions, or what is published require a separate review decision.
+
 Project-specific safety, consent, archive, contributor, and release rules remain authoritative within their scope. Where rules conflict, surface the conflict and obtain a decision rather than silently overriding it. Do not copy private working records into public governance files.
 
 [Repository introduction](../README.md) · [Repository map](../root_map.md) · [Contribution guidance](../contributing.md)
