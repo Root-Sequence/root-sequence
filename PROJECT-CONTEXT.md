@@ -57,7 +57,7 @@ These are typed transformations, not a command hierarchy.
 
 - Treat relationships—dependencies, interfaces, feedbacks, authority, translations, flows, conditions, and histories—as first-class objects of inquiry.
 - Route mechanisms to the fields and methods that study them, then reconnect findings without erasing domain differences.
-- Use epistemic contrast before convergence and deliberative inquiry before consequential collective judgment or authorization; preserve uncertainty, dissent, and revision conditions.
+- Use epistemic contrast before convergence and deliberative inquiry before a group makes a consequential judgment or authorizes a consequential action; preserve uncertainty, dissent, and revision conditions.
 - Preserve one canonical home and link rather than copying undifferentiated material.
 - Distinguish evidence, interpretation, hypothesis, normative position, and fiction.
 - Treat disagreement and failed connections as information.
