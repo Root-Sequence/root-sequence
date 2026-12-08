@@ -1,7 +1,7 @@
 # Publication review
 
 **Status:** proposed procedure; AI-assisted; author review pending.  
-**Scope:** review before first disclosure, including public branches, pull requests, issues, attachments, releases, and deployment artifacts.
+**Scope:** review before first disclosure (including public branches, pull requests, issues, attachments, releases, and deployment artifacts) and focused review of substantive revisions to public research.
 
 ## Three disclosure levels
 
@@ -24,6 +24,10 @@ These are handling decisions, not badges of importance. Incompleteness alone is 
 5. **Record provenance and limits.** Identify human contributions, AI assistance, prior work, evidence status, known weaknesses, and the exact version. See [attribution](attribution-provenance.md).
 6. **Authorize the boundary crossing.** The responsible person explicitly approves the exact public-safe version and destination. Unresolved serious risk or missing permission means hold. Research approval and website deployment approval remain separate.
 7. **Verify the actual release.** Inspect the rendered files, links, attachments, commit history exposed by the chosen sharing method, and automation outputs. Record what was actually published, not merely what was planned.
+
+## Substantive revisions to public research
+
+Before publishing a revision that changes a research claim or its evidence limits, have the responsible author or designated reviewer approve the specific changes. Review the changed passage and the context needed to assess it.
 
 ## Minimal release record
 
