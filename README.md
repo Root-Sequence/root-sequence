@@ -149,3 +149,5 @@ Root Sequence’s own material is released under [CC0 1.0](license). Check the o
 ## Collaborating on the inquiry
 
 The [commons collaboration proposal](commons/README.md#collaboration-as-a-living-experiment) explores how people can contribute and disagree while keeping clear boundaries around responsibility and decisions. The practices remain proposals for review.
+
+[Development record](WORK-RECORD.md)

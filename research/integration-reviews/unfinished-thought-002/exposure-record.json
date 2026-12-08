@@ -1,0 +1,72 @@
+{
+  "scope": "Recorded worker-call metadata for UT-002, with message payloads withheld from this candidate. The source review returned opaque message fields; their content was not independently inspected or authenticated. Recorded context settings and timing are not proof of actual backend isolation or exposure.",
+  "source_revision": "794e4c0242e1a5b5bc2d07f89b4e033b6cd6dbf3",
+  "source_git_blob": "c6154f36b80e8dc9f2e8fcd824abd6bebb20c5ed",
+  "record_status": "Public-safe metadata summary prepared 2026-12-06; original file remains in the previous draft history. Not a reconstruction of the exact worker prompts.",
+  "readable_artifacts": [
+    "exposure-packets/producer-A.json",
+    "exposure-packets/producer-B.json",
+    "exposure-packets/producer-C.json",
+    "initial-evaluation-input.json",
+    "revised-evaluation-input.json",
+    "run.json"
+  ],
+  "prompts": [
+    {
+      "operation": "spawn_agent",
+      "task": "response_a",
+      "fork_turns": "none",
+      "timestamp": "2026-11-28T07:34:19.244Z",
+      "message": "Withheld; opaque in review representation"
+    },
+    {
+      "operation": "spawn_agent",
+      "task": "response_b",
+      "fork_turns": "none",
+      "timestamp": "2026-11-28T07:34:30.292Z",
+      "message": "Withheld; opaque in review representation"
+    },
+    {
+      "operation": "spawn_agent",
+      "task": "response_c",
+      "fork_turns": "none",
+      "timestamp": "2026-11-28T07:34:41.569Z",
+      "message": "Withheld; opaque in review representation"
+    },
+    {
+      "operation": "spawn_agent",
+      "task": "initial_evaluator",
+      "fork_turns": "none",
+      "timestamp": "2026-11-28T07:36:18.275Z",
+      "message": "Withheld; opaque in review representation"
+    },
+    {
+      "operation": "followup_task",
+      "task": "response_a",
+      "fork_turns": null,
+      "timestamp": "2026-11-28T07:39:09.001Z",
+      "message": "Withheld; opaque in review representation"
+    },
+    {
+      "operation": "followup_task",
+      "task": "response_b",
+      "fork_turns": null,
+      "timestamp": "2026-11-28T07:39:15.528Z",
+      "message": "Withheld; opaque in review representation"
+    },
+    {
+      "operation": "followup_task",
+      "task": "response_c",
+      "fork_turns": null,
+      "timestamp": "2026-11-28T07:39:24.027Z",
+      "message": "Withheld; opaque in review representation"
+    },
+    {
+      "operation": "spawn_agent",
+      "task": "revised_evaluator",
+      "fork_turns": "none",
+      "timestamp": "2026-11-28T07:41:06.161Z",
+      "message": "Withheld; opaque in review representation"
+    }
+  ]
+}
